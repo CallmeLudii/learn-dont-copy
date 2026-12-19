@@ -12,6 +12,8 @@ Add **1/2 + 1/3** in the [browser lesson](https://callmeludii.github.io/learn-do
 
 The browser lesson is a fixed, local exercise. The installed skill adapts the dialogue to the learner's topic and language.
 
+[![The live fractions lesson catches the 2/5 mistake and offers a pointer about common denominators](docs/assets/lesson-preview.jpg)](https://callmeludii.github.io/learn-dont-copy/#lesson)
+
 ## How a session works
 
 | What the learner needs | What the tutor does |
