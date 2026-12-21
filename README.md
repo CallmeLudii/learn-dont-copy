@@ -4,7 +4,7 @@
 
 **A tutor skill for learners who want to do the next problem themselves.** Use it in Codex or Claude Code to get a useful hint, uncover a misconception, and practise on a new problem without help.
 
-[Try the interactive lesson](https://callmeludii.github.io/learn-dont-copy/) · [Read example dialogues](examples/tutoring-dialogues.md) · [Install](#install) · [Download the share card](docs/assets/social-preview.jpg)
+[Try the interactive lesson](https://callmeludii.github.io/learn-dont-copy/) · [Read example dialogues](examples/tutoring-dialogues.md) · [Install](#install) · [Download the share card](docs/assets/social-preview.jpg) · [MIT](LICENSE)
 
 ## Try it in two minutes
 
