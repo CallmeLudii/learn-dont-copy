@@ -55,3 +55,7 @@ An earlier author-run evaluation used three scripted scenarios: German-language 
 These are checks of tutor behaviour in scripted situations. They are separate from evidence of learning outcomes. See the [research notes](references/retrieval-and-spacing.md) for studies that informed the teaching design.
 
 If a hint in your session was too revealing or too vague, a brief synthetic example in [GitHub Issues](https://github.com/CallmeLudii/learn-dont-copy/issues) makes the feedback actionable.
+
+## License
+
+The original skill, source code, examples and documentation are available under the [MIT License](LICENSE). Logos, promotional artwork and third-party material are outside this grant and retain their applicable terms.
